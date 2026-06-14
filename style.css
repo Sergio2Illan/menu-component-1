@@ -1,0 +1,79 @@
+:root {
+    --sidebar-bg: #1a1c23;
+    --link-hover: #2d2f39;
+    --accent: #4ade80; /* El verde neón para el activo */
+    --text-color: #94a3b8;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    color: white;
+    background: #f1f5f9;
+    font-family: 'Inter', sans-serif;
+}
+
+.navbar{
+    /* padding: 20px; */
+    background-color: var(--sidebar-bg);
+    width: 250px;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+
+.navbar__logo{
+    padding: 15px;
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.logo__main{
+    width: 40px;
+    height: 40px;
+    background-color: var(--accent);
+    border-radius: 10px;
+    display: grid;
+    place-content: center;
+    color: var(--link-hover);
+    
+}
+
+.navbar__links{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.links__item{
+    padding: 10px;
+    text-decoration: none;
+    color: var(--text-color);
+    display: flex;
+    gap: 20px;
+}
+
+.active{
+    background-color: var(--link-hover);
+    color: white;
+}
+
+.links__item:hover{
+    background-color: var(--link-hover);
+    color: white;
+}
+
+.navbar-bottom{
+    border-top: 1px solid var(--text-color);
+}
+
+
